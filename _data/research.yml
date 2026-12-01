@@ -1,6 +1,5 @@
 # Research themes and selected publications.
 # Author lists are abbreviated in source order, retaining Lei Hu.
-# Review status follows _pages/about.md and is separate from publication venue.
 - id: spatial-biology
   title: Spatial Biology and Gene Regulation
   description: >-
@@ -32,7 +31,6 @@
       url: https://starnet-tutorials.readthedocs.io/en/latest
     doi: 10.1101/2025.08.21.671434
     authors_truncated: true
-    review_status: In revision at Nature Methods
   - title: Region-specific 3D transcriptional dynamics during human fetal brain development
     short_title: the fetal brain study
     authors:
@@ -49,7 +47,6 @@
     - label: Code
       url: https://github.com/DBinary/FetalBrain_GRN_2026
     authors_truncated: true
-    review_status: In revision at Vita
 - id: ai-agents
   title: AI and Agents for Life Sciences
   description: >-
@@ -114,7 +111,6 @@
       url: https://github.com/omicverse/omicverse
     doi: 10.64898/2026.06.11.731775
     authors_truncated: true
-    review_status: Under peer review at Cell
   - title: 'ProMeta: A meta-learning framework for robust disease diagnosis and prediction
       from plasma proteomics'
     short_title: ProMeta

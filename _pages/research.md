@@ -33,9 +33,6 @@ hide_title: true
               {% endfor %}
             </div>
             <div class="research-work__meta"><em>{{ work.venue }}</em>{% if work.volume %} <strong>{{ work.volume }}</strong>{% if work.issue %}({{ work.issue }}){% endif %}{% endif %}{% if work.pages %}, {{ work.pages }}{% elsif work.article_number %}, {{ work.article_number }}{% endif %} ({{ work.year }}).</div>
-            {% if work.review_status %}
-            <div class="research-work__status">{{ work.review_status | escape }}</div>
-            {% endif %}
             {% if work.doi %}
             <div class="research-work__doi">DOI: <a href="https://doi.org/{{ work.doi }}">{{ work.doi }}</a></div>
             {% endif %}

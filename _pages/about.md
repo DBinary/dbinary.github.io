@@ -38,7 +38,7 @@ My main research interest focus on **AI for Life Sciences**, supported by Nation
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">BioRxiv</div><img src='../images/starnet.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[STARNet enables spatially resolved inference of gene regulatory networks from spatial multi-omics data](https://www.biorxiv.org/content/10.1101/2025.08.21.671434v2) **Lei Hu<sup>†</sup>**, Shichen Zhang<sup>†</sup>, *Xuting Zhang<sup>†</sup>*, Yihai Luo<sup>†</sup>, *Haoteng Gu*, *Peng Liu*, *Sheng Mao*, Li Chen, Yuhao Xia, Minghao Yang, Sai Zhang, Yaosen Min, Han Li, Peizhuo Wang, Hongtao Yu<sup>✉</sup>, Jianyang Zeng<sup>✉</sup>. *<b>BioRxiv (In Revision in Nature Methods)</b>*, 2025.08 21.671434 (2025).<br>
+[STARNet enables spatially resolved inference of gene regulatory networks from spatial multi-omics data](https://www.biorxiv.org/content/10.1101/2025.08.21.671434v2) **Lei Hu<sup>†</sup>**, Shichen Zhang<sup>†</sup>, *Xuting Zhang<sup>†</sup>*, Yihai Luo<sup>†</sup>, *Haoteng Gu*, *Peng Liu*, *Sheng Mao*, Li Chen, Yuhao Xia, Minghao Yang, Sai Zhang, Yaosen Min, Han Li, Peizhuo Wang, Hongtao Yu<sup>✉</sup>, Jianyang Zeng<sup>✉</sup>. *<b>BioRxiv</b>*, 2025.08.21.671434 (2025).<br>
 <img src="https://raw.githubusercontent.com/mingsun-tse/mingsun-tse.github.io/master/images/pdf_icon.png" width="20" height="20" hspace="5">
 <span><a href="https://www.biorxiv.org/content/10.1101/2025.08.21.671434v2">Biorxiv</a></span><br>
 <img src="https://raw.githubusercontent.com/mingsun-tse/mingsun-tse.github.io/master/images/github_icon.png" width="20" height="20" hspace="5">
@@ -57,10 +57,10 @@ My main research interest focus on **AI for Life Sciences**, supported by Nation
 </div>
 </div>
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">In review</div><img src='../images/fetal_brain_2026.png' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">Manuscript</div><img src='../images/fetal_brain_2026.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-Region-specific 3D transcriptional dynamics during human fetal brain development. Song Hu<sup>†</sup>, Zhenkun Zhuang<sup>†</sup>, Cuiyu Yang<sup>†</sup>, Tao Zhou<sup>†</sup>, <b>Lei Hu<sup>†</sup></b>, Yibin Pan<sup>†</sup>, Rujin Zhuang<sup>†</sup>, Fubaoqian Huang<sup>†</sup>, ..., Haibo Jia<sup>✉</sup>, Xuelian He<sup>✉</sup>, Songying Zhang<sup>✉</sup>, Shiping Liu<sup>✉</sup>, Hongtao Yu<sup>✉</sup>. *<b>(In Revision in Vita)</b>* (2026).<br>
+Region-specific 3D transcriptional dynamics during human fetal brain development. Song Hu<sup>†</sup>, Zhenkun Zhuang<sup>†</sup>, Cuiyu Yang<sup>†</sup>, Tao Zhou<sup>†</sup>, <b>Lei Hu<sup>†</sup></b>, Yibin Pan<sup>†</sup>, Rujin Zhuang<sup>†</sup>, Fubaoqian Huang<sup>†</sup>, ..., Haibo Jia<sup>✉</sup>, Xuelian He<sup>✉</sup>, Songying Zhang<sup>✉</sup>, Shiping Liu<sup>✉</sup>, Hongtao Yu<sup>✉</sup>. *<b>Manuscript</b>* (2026).<br>
 <img src="https://raw.githubusercontent.com/mingsun-tse/mingsun-tse.github.io/master/images/github_icon.png" width="20" height="20" hspace="5">
 <span><a href="https://github.com/DBinary/FetalBrain_GRN_2026">Code</a></span><br>
 </div>
@@ -69,7 +69,7 @@ Region-specific 3D transcriptional dynamics during human fetal brain development
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">BioRxiv</div><img src='../images/omicos.png' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
-[OmicOS: A Comprehensive Omics Ecosystem Infrastructure and Agent System for the AI Era](https://www.biorxiv.org/content/10.64898/2026.06.11.731775v1) Zehua Zeng<sup>†,✉</sup>, Xu Meng<sup>†</sup>, <b>Lei Hu<sup>†</sup></b>, Chen Li<sup>†</sup>, ..., Xuegong Zhang<sup>✉</sup>, Yuanyan Xiong<sup>✉</sup>, Hongwu Du<sup>✉</sup>. *<b>BioRxiv (Under Peer Review in Cell</b>)*, 2026.06.11.731775 (2026).<br>
+[OmicOS: A Comprehensive Omics Ecosystem Infrastructure and Agent System for the AI Era](https://www.biorxiv.org/content/10.64898/2026.06.11.731775v1) Zehua Zeng<sup>†,✉</sup>, Xu Meng<sup>†</sup>, <b>Lei Hu<sup>†</sup></b>, Chen Li<sup>†</sup>, ..., Xuegong Zhang<sup>✉</sup>, Yuanyan Xiong<sup>✉</sup>, Hongwu Du<sup>✉</sup>. *<b>BioRxiv</b>*, 2026.06.11.731775 (2026).<br>
 <img src="https://raw.githubusercontent.com/mingsun-tse/mingsun-tse.github.io/master/images/pdf_icon.png" width="20" height="20" hspace="5">
 <span><a href="https://www.biorxiv.org/content/10.64898/2026.06.11.731775v1">Biorxiv</a></span><br>
 <img src="https://raw.githubusercontent.com/mingsun-tse/mingsun-tse.github.io/master/images/github_icon.png" width="20" height="20" hspace="5">
